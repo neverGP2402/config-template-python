@@ -1,0 +1,58 @@
+2025.12.15 09:50:20.634 2248 MainThread global          CRITICAL UNCAUGHT_EXCEPTION
+Traceback (most recent call last):
+  File "d:\TVM-SOURCE\MY-PROJECT\config-logger-python\main.py", line 45, in <module>
+    1 / 0  # không try/except
+ZeroDivisionError: division by zero
+2025.12.15 09:52:37.242 11288 MainThread global          CRITICAL UNCAUGHT_EXCEPTION
+Traceback (most recent call last):
+  File "d:\TVM-SOURCE\MY-PROJECT\config-logger-python\main.py", line 47, in <module>
+    1 / 0
+ZeroDivisionError: division by zero
+2025.12.15 10:03:36.264 21728 MainThread global          CRITICAL UNCAUGHT_EXCEPTION
+Traceback (most recent call last):
+  File "d:\TVM-SOURCE\MY-PROJECT\config-logger-python\main.py", line 48, in <module>
+    1 / 0
+ZeroDivisionError: division by zero
+2025.12.15 10:06:21.723 CRITICAL 1764 MainThread global          UNCAUGHT_EXCEPTION
+Traceback (most recent call last):
+  File "d:\TVM-SOURCE\MY-PROJECT\config-logger-python\main.py", line 48, in <module>
+    1 / 0
+ZeroDivisionError: division by zero
+2025.12.15 10:53:21.938 CRITICAL 21848 MainThread global          UNCAUGHT_EXCEPTION
+Traceback (most recent call last):
+  File "d:\TVM-SOURCE\MY-PROJECT\config-logger-python\main.py", line 48, in <module>
+    1 / 0
+ZeroDivisionError: division by zero
+2025.12.15 10:55:35.326 CRITICAL 13088 MainThread global          UNCAUGHT_EXCEPTION
+Traceback (most recent call last):
+  File "d:\TVM-SOURCE\MY-PROJECT\config-logger-python\main.py", line 48, in <module>
+    1 / 0
+ZeroDivisionError: division by zero
+2025.12.15 10:58:30.928 CRITICAL 3160 MainThread global          UNCAUGHT_EXCEPTION
+Traceback (most recent call last):
+  File "d:\TVM-SOURCE\MY-PROJECT\config-logger-python\main.py", line 36, in <module>
+    run()
+  File "d:\TVM-SOURCE\MY-PROJECT\config-logger-python\service.py", line 2, in run
+    raise ValueError("Lỗi trong service.py")
+ValueError: Lỗi trong service.py
+2025.12.15 10:59:17.454 CRITICAL 21768 MainThread global          UNCAUGHT_EXCEPTION
+Traceback (most recent call last):
+  File "d:\TVM-SOURCE\MY-PROJECT\config-logger-python\main.py", line 45, in <module>
+    run()
+  File "d:\TVM-SOURCE\MY-PROJECT\config-logger-python\service.py", line 2, in run
+    raise ValueError("Lỗi trong service.py")
+ValueError: Lỗi trong service.py
+2025.12.15 11:00:07.190 CRITICAL 14900 MainThread global          UNCAUGHT_EXCEPTION
+Traceback (most recent call last):
+  File "d:\TVM-SOURCE\MY-PROJECT\config-logger-python\main.py", line 45, in <module>
+    service.run()
+  File "d:\TVM-SOURCE\MY-PROJECT\config-logger-python\service.py", line 2, in run
+    raise ValueError("Lỗi trong service.py")
+ValueError: Lỗi trong service.py
+2025.12.15 11:00:46.327 CRITICAL 2980 MainThread global          UNCAUGHT_EXCEPTION
+Traceback (most recent call last):
+  File "d:\TVM-SOURCE\MY-PROJECT\config-logger-python\main.py", line 45, in <module>
+    service.run()
+  File "d:\TVM-SOURCE\MY-PROJECT\config-logger-python\service.py", line 3, in run
+    raise ValueError("Lỗi trong service.py")
+ValueError: Lỗi trong service.py

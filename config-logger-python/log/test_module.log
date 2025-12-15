@@ -1,0 +1,116 @@
+2025.12.15 09:17:03.816 18480 test_module     INFO     1.99 - Test log local
+2025.12.15 09:24:28.424 21444 test_module     DEBUG    DEBUG: Giá trị biến x=10, y=20
+2025.12.15 09:24:28.934 21444 test_module     INFO     INFO: Người dùng đăng nhập thành công
+2025.12.15 09:24:29.446 21444 test_module     WARNING  WARNING: Thời gian phản hồi API chậm
+2025.12.15 09:24:29.959 21444 test_module     ERROR    ERROR: Lỗi chia cho 0
+2025.12.15 09:24:30.471 21444 test_module     CRITICAL CRITICAL: Không kết nối được database
+2025.12.15 09:25:04.571 17336 test_module     DEBUG    DEBUG: Giá trị biến x=10, y=20
+2025.12.15 09:25:05.081 17336 test_module     INFO     INFO: Người dùng đăng nhập thành công
+2025.12.15 09:25:05.582 17336 test_module     WARNING  WARNING: Thời gian phản hồi API chậm
+2025.12.15 09:25:06.098 17336 test_module     ERROR    ERROR: Lỗi chia cho 0
+2025.12.15 09:25:06.611 17336 test_module     CRITICAL CRITICAL: Không kết nối được database
+2025.12.15 09:25:41.145 5408 test_module     DEBUG    DEBUG: Giá trị biến x=10, y=20
+2025.12.15 09:25:41.651 5408 test_module     INFO     INFO: Người dùng đăng nhập thành công
+2025.12.15 09:25:42.165 5408 test_module     WARNING  WARNING: Thời gian phản hồi API chậm
+2025.12.15 09:25:42.676 5408 test_module     ERROR    ERROR: Lỗi chia cho 0
+2025.12.15 09:25:43.191 5408 test_module     CRITICAL CRITICAL: Không kết nối được database
+2025.12.15 09:27:33.443 13844 test_module     DEBUG    DEBUG: Giá trị biến x=10, y=20
+2025.12.15 09:27:33.952 13844 test_module     INFO     INFO: Người dùng đăng nhập thành công
+2025.12.15 09:27:34.460 13844 test_module     WARNING  WARNING: Thời gian phản hồi API chậm
+2025.12.15 09:27:34.964 13844 test_module     ERROR    ERROR: Lỗi chia cho 0
+2025.12.15 09:27:35.473 13844 test_module     CRITICAL CRITICAL: Không kết nối được database
+2025.12.15 09:42:08.966 5740 MainThread test_module     DEBUG    DEBUG: Giá trị biến x=10, y=20
+2025.12.15 09:42:09.476 5740 MainThread test_module     INFO     INFO: Người dùng đăng nhập thành công
+2025.12.15 09:42:09.982 5740 MainThread test_module     WARNING  WARNING: Thời gian phản hồi API chậm
+2025.12.15 09:42:10.493 5740 MainThread test_module     ERROR    ERROR: Lỗi chia cho 0
+2025.12.15 09:42:10.998 5740 MainThread test_module     CRITICAL CRITICAL: Không kết nối được database
+2025.12.15 09:44:42.798 21404 MainThread test_module     DEBUG    DEBUG: Giá trị biến x=10, y=20
+2025.12.15 09:44:43.298 21404 MainThread test_module     INFO     INFO: Người dùng đăng nhập thành công
+2025.12.15 09:44:43.811 21404 MainThread test_module     WARNING  WARNING: Thời gian phản hồi API chậm
+2025.12.15 09:44:44.312 21404 MainThread test_module     ERROR    ERROR: Lỗi chia cho 0
+2025.12.15 09:44:44.828 21404 MainThread test_module     CRITICAL CRITICAL: Không kết nối được database
+2025.12.15 09:45:16.883 20956 MainThread test_module     DEBUG    DEBUG: Giá trị biến x=10, y=20
+2025.12.15 09:45:17.389 20956 MainThread test_module     INFO     INFO: Người dùng đăng nhập thành công
+2025.12.15 09:45:17.892 20956 MainThread test_module     WARNING  WARNING: Thời gian phản hồi API chậm
+2025.12.15 09:45:18.399 20956 MainThread test_module     ERROR    ERROR: Lỗi chia cho 0
+2025.12.15 09:45:18.910 20956 MainThread test_module     CRITICAL CRITICAL: Không kết nối được database
+2025.12.15 09:50:18.589 2248 MainThread test_module     DEBUG    DEBUG: Giá trị biến x=10, y=20
+2025.12.15 09:50:19.102 2248 MainThread test_module     INFO     INFO: Người dùng đăng nhập thành công
+2025.12.15 09:50:19.617 2248 MainThread test_module     WARNING  WARNING: Thời gian phản hồi API chậm
+2025.12.15 09:50:20.118 2248 MainThread test_module     ERROR    ERROR: Lỗi chia cho 0
+2025.12.15 09:50:20.632 2248 MainThread test_module     CRITICAL CRITICAL: Không kết nối được database
+2025.12.15 09:52:35.199 11288 MainThread test_module     DEBUG    DEBUG: Giá trị biến x=10, y=20
+2025.12.15 09:52:35.713 11288 MainThread test_module     INFO     INFO: Người dùng đăng nhập thành công
+2025.12.15 09:52:36.226 11288 MainThread test_module     WARNING  WARNING: Thời gian phản hồi API chậm
+2025.12.15 09:52:36.727 11288 MainThread test_module     ERROR    ERROR: Lỗi chia cho 0
+Traceback (most recent call last):
+  File "d:\TVM-SOURCE\MY-PROJECT\config-logger-python\main.py", line 36, in <module>
+    1 / 0
+ZeroDivisionError: division by zero
+2025.12.15 09:52:37.240 11288 MainThread test_module     CRITICAL CRITICAL: Không kết nối được database
+2025.12.15 10:03:34.209 21728 MainThread test_module     DEBUG    DEBUG: Giá trị biến x=10, y=20
+2025.12.15 10:03:34.724 21728 MainThread test_module     INFO     INFO: Người dùng đăng nhập thành công
+2025.12.15 10:03:35.239 21728 MainThread test_module     WARNING  WARNING: Thời gian phản hồi API chậm
+2025.12.15 10:03:35.752 21728 MainThread test_module     ERROR    ERROR: Lỗi chia cho 0
+Traceback (most recent call last):
+  File "d:\TVM-SOURCE\MY-PROJECT\config-logger-python\main.py", line 37, in <module>
+    1 / 0
+ZeroDivisionError: division by zero
+2025.12.15 10:03:36.264 21728 MainThread test_module     CRITICAL CRITICAL: Không kết nối được database
+2025.12.15 10:06:19.684 DEBUG    1764 MainThread test_module     DEBUG: Giá trị biến x=10, y=20
+2025.12.15 10:06:20.195 INFO     1764 MainThread test_module     INFO: Người dùng đăng nhập thành công
+2025.12.15 10:06:20.703 WARNING  1764 MainThread test_module     WARNING: Thời gian phản hồi API chậm
+2025.12.15 10:06:21.213 ERROR    1764 MainThread test_module     ERROR: Lỗi chia cho 0
+Traceback (most recent call last):
+  File "d:\TVM-SOURCE\MY-PROJECT\config-logger-python\main.py", line 37, in <module>
+    1 / 0
+ZeroDivisionError: division by zero
+2025.12.15 10:06:21.722 CRITICAL 1764 MainThread test_module     CRITICAL: Không kết nối được database
+2025.12.15 10:53:19.896 DEBUG    21848 MainThread test_module     DEBUG: Giá trị biến x=10, y=20
+2025.12.15 10:53:20.410 INFO     21848 MainThread test_module     INFO: Người dùng đăng nhập thành công
+2025.12.15 10:53:20.919 WARNING  21848 MainThread test_module     WARNING: Thời gian phản hồi API chậm
+2025.12.15 10:53:21.430 ERROR    21848 MainThread test_module     ERROR: Lỗi chia cho 0
+Traceback (most recent call last):
+  File "d:\TVM-SOURCE\MY-PROJECT\config-logger-python\main.py", line 37, in <module>
+    1 / 0
+ZeroDivisionError: division by zero
+2025.12.15 10:53:21.937 CRITICAL 21848 MainThread test_module     CRITICAL: Không kết nối được database
+2025.12.15 10:55:33.299 DEBUG    13088 MainThread test_module     DEBUG: Giá trị biến x=10, y=20
+2025.12.15 10:55:33.803 INFO     13088 MainThread test_module     INFO: Người dùng đăng nhập thành công
+2025.12.15 10:55:34.304 WARNING  13088 MainThread test_module     WARNING: Thời gian phản hồi API chậm
+2025.12.15 10:55:34.816 ERROR    13088 MainThread test_module     ERROR: Lỗi chia cho 0
+Traceback (most recent call last):
+  File "d:\TVM-SOURCE\MY-PROJECT\config-logger-python\main.py", line 37, in <module>
+    1 / 0
+ZeroDivisionError: division by zero
+2025.12.15 10:55:35.326 CRITICAL 13088 MainThread test_module     CRITICAL: Không kết nối được database
+2025.12.15 10:58:29.399 DEBUG    3160 MainThread test_module     DEBUG: Giá trị biến x=10, y=20
+2025.12.15 10:58:29.904 INFO     3160 MainThread test_module     INFO: Người dùng đăng nhập thành công
+2025.12.15 10:58:30.415 WARNING  3160 MainThread test_module     WARNING: Thời gian phản hồi API chậm
+2025.12.15 10:59:15.403 DEBUG    21768 MainThread test_module     DEBUG: Giá trị biến x=10, y=20
+2025.12.15 10:59:15.916 INFO     21768 MainThread test_module     INFO: Người dùng đăng nhập thành công
+2025.12.15 10:59:16.429 WARNING  21768 MainThread test_module     WARNING: Thời gian phản hồi API chậm
+2025.12.15 10:59:16.944 ERROR    21768 MainThread test_module     ERROR: Lỗi chia cho 0
+Traceback (most recent call last):
+  File "d:\TVM-SOURCE\MY-PROJECT\config-logger-python\main.py", line 37, in <module>
+    1 / 0
+ZeroDivisionError: division by zero
+2025.12.15 10:59:17.454 CRITICAL 21768 MainThread test_module     CRITICAL: Không kết nối được database
+2025.12.15 11:00:05.147 DEBUG    14900 MainThread test_module     DEBUG: Giá trị biến x=10, y=20
+2025.12.15 11:00:05.659 INFO     14900 MainThread test_module     INFO: Người dùng đăng nhập thành công
+2025.12.15 11:00:06.173 WARNING  14900 MainThread test_module     WARNING: Thời gian phản hồi API chậm
+2025.12.15 11:00:06.675 ERROR    14900 MainThread test_module     ERROR: Lỗi chia cho 0
+Traceback (most recent call last):
+  File "d:\TVM-SOURCE\MY-PROJECT\config-logger-python\main.py", line 37, in <module>
+    1 / 0
+ZeroDivisionError: division by zero
+2025.12.15 11:00:07.189 CRITICAL 14900 MainThread test_module     CRITICAL: Không kết nối được database
+2025.12.15 11:00:44.300 DEBUG    2980 MainThread test_module     DEBUG: Giá trị biến x=10, y=20
+2025.12.15 11:00:44.813 INFO     2980 MainThread test_module     INFO: Người dùng đăng nhập thành công
+2025.12.15 11:00:45.314 WARNING  2980 MainThread test_module     WARNING: Thời gian phản hồi API chậm
+2025.12.15 11:00:45.815 ERROR    2980 MainThread test_module     ERROR: Lỗi chia cho 0
+Traceback (most recent call last):
+  File "d:\TVM-SOURCE\MY-PROJECT\config-logger-python\main.py", line 37, in <module>
+    1 / 0
+ZeroDivisionError: division by zero
+2025.12.15 11:00:46.327 CRITICAL 2980 MainThread test_module     CRITICAL: Không kết nối được database
